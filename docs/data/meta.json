@@ -1,43 +1,43 @@
 {
- "asof": "2026-11-25",
- "generated_at": "2026-11-27 03:33 UTC",
- "window_start": "2025-11-25",
+ "asof": "2026-11-27",
+ "generated_at": "2026-11-28 06:22 UTC",
+ "window_start": "2025-11-28",
  "ytd_start": "2026-01-02",
- "n_days": 501,
+ "n_days": 500,
  "sources": {
-  "gateway": "connected",
+  "gateway": "down",
   "counts": {
    "yahoo": 29
   },
-  "fetched_at": "2026-11-27 03:33 UTC",
+  "fetched_at": "2026-11-28 06:22 UTC",
   "per_ticker": {
    "CIBR": "yahoo",
    "HACK": "yahoo",
-   "BUG": "yahoo",
-   "IGV": "yahoo",
    "SMH": "yahoo",
    "SOXX": "yahoo",
    "QQQ": "yahoo",
    "SPY": "yahoo",
    "NVDA": "yahoo",
    "AVGO": "yahoo",
-   "CRWD": "yahoo",
    "PANW": "yahoo",
    "FTNT": "yahoo",
-   "ZS": "yahoo",
    "NET": "yahoo",
    "OKTA": "yahoo",
    "S": "yahoo",
    "CHKP": "yahoo",
-   "GEN": "yahoo",
    "TENB": "yahoo",
    "RBRK": "yahoo",
    "QLYS": "yahoo",
    "AKAM": "yahoo",
+   "SNOW": "yahoo",
+   "BUG": "yahoo",
+   "IGV": "yahoo",
+   "CRWD": "yahoo",
+   "ZS": "yahoo",
+   "GEN": "yahoo",
    "FFIV": "yahoo",
    "CSCO": "yahoo",
    "DDOG": "yahoo",
-   "SNOW": "yahoo",
    "^VIX": "yahoo",
    "^TNX": "yahoo"
   }
@@ -50,7 +50,23 @@
  "site_url": "https://becks-w.github.io/cibr-live/",
  "stale_after_days": 4,
  "title": "网络安全行业深度复盘：CIBR 龙头",
- "alerts": [],
+ "alerts": [
+  {
+   "kind": "move",
+   "level": "good",
+   "text": "CIBR 单日 +3.0%（SMH +4.2%、QQQ +2.7%、IGV +2.6%）；当日成交量 1.13 百万股，为前 20 个交易日日均成交量（2.60 百万股）的 0.43 倍（缩量；Yahoo 全市场口径）"
+  },
+  {
+   "kind": "cal",
+   "level": "warning",
+   "text": "2026-11-30 RBRK FQ3（日期已确认）：订阅 ARR 净新增是否回升、FCF"
+  },
+  {
+   "kind": "data",
+   "level": "warning",
+   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
+  }
+ ],
  "archives": [
   "2026-11-02",
   "2026-11-03",
@@ -69,6 +85,7 @@
   "2026-11-20",
   "2026-11-23",
   "2026-11-24",
-  "2026-11-25"
+  "2026-11-25",
+  "2026-11-27"
  ]
 }
