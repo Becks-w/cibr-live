@@ -1,6 +1,6 @@
 {
  "asof": "2026-11-27",
- "generated_at": "2026-11-28 06:22 UTC",
+ "generated_at": "2026-11-29 03:27 UTC",
  "window_start": "2025-11-28",
  "ytd_start": "2026-01-02",
  "n_days": 500,
@@ -9,35 +9,35 @@
   "counts": {
    "yahoo": 29
   },
-  "fetched_at": "2026-11-28 06:22 UTC",
+  "fetched_at": "2026-11-29 03:10 UTC",
   "per_ticker": {
    "CIBR": "yahoo",
    "HACK": "yahoo",
+   "BUG": "yahoo",
+   "IGV": "yahoo",
    "SMH": "yahoo",
    "SOXX": "yahoo",
    "QQQ": "yahoo",
    "SPY": "yahoo",
    "NVDA": "yahoo",
    "AVGO": "yahoo",
+   "CRWD": "yahoo",
    "PANW": "yahoo",
    "FTNT": "yahoo",
+   "ZS": "yahoo",
    "NET": "yahoo",
    "OKTA": "yahoo",
    "S": "yahoo",
    "CHKP": "yahoo",
+   "GEN": "yahoo",
    "TENB": "yahoo",
    "RBRK": "yahoo",
    "QLYS": "yahoo",
    "AKAM": "yahoo",
-   "SNOW": "yahoo",
-   "BUG": "yahoo",
-   "IGV": "yahoo",
-   "CRWD": "yahoo",
-   "ZS": "yahoo",
-   "GEN": "yahoo",
    "FFIV": "yahoo",
    "CSCO": "yahoo",
    "DDOG": "yahoo",
+   "SNOW": "yahoo",
    "^VIX": "yahoo",
    "^TNX": "yahoo"
   }
@@ -60,6 +60,16 @@
    "kind": "cal",
    "level": "warning",
    "text": "2026-11-30 RBRK FQ3（日期已确认）：订阅 ARR 净新增是否回升、FCF"
+  },
+  {
+   "kind": "cal",
+   "level": "warning",
+   "text": "2026-12-01 OKTA FQ3（盘后）：cRPO 增速 ≥ 12%、AI Agent 身份产品的客户数"
+  },
+  {
+   "kind": "cal",
+   "level": "warning",
+   "text": "2026-12-01 CRWD FQ3（盘后）：净新增 ARR 指引 $343-347M 是否达成、Flex ARR"
   },
   {
    "kind": "data",
