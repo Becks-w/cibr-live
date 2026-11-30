@@ -1,6 +1,6 @@
 {
  "asof": "2026-11-27",
- "generated_at": "2026-11-29 03:27 UTC",
+ "generated_at": "2026-11-30 03:00 UTC",
  "window_start": "2025-11-28",
  "ytd_start": "2026-01-02",
  "n_days": 500,
@@ -9,7 +9,7 @@
   "counts": {
    "yahoo": 29
   },
-  "fetched_at": "2026-11-29 03:10 UTC",
+  "fetched_at": "2026-11-30 03:00 UTC",
   "per_ticker": {
    "CIBR": "yahoo",
    "HACK": "yahoo",
@@ -70,6 +70,11 @@
    "kind": "cal",
    "level": "warning",
    "text": "2026-12-01 CRWD FQ3（盘后）：净新增 ARR 指引 $343-347M 是否达成、Flex ARR"
+  },
+  {
+   "kind": "cal",
+   "level": "warning",
+   "text": "2026-12-02 ZS FQ1（日期已确认）：ARR 增速能否守住 17-19%、销售团队流失后的管线"
   },
   {
    "kind": "data",
