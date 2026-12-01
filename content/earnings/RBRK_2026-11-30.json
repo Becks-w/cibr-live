@@ -1,0 +1,127 @@
+{
+ "reported": true,
+ "report_timing": "after_close",
+ "ticker": "RBRK",
+ "date": "2026-11-30",
+ "report_date": "2026-11-30",
+ "quarter": "FY27 Q3",
+ "revenue_b": 0.4615,
+ "rev_yoy_pct": 32,
+ "op_margin_pct": 11.4,
+ "fcf_margin_pct": 21,
+ "ntm_rev_b": null,
+ "reaction_date": "2026-12-01",
+ "reaction_pct": null,
+ "guide": "Q4 收入指引 $456–458M，低于 Q3 的 $461.5M（环比下降，原因含 APAC 硬件退出、material rights 递减）；FY27 全年上调：ARR $1.900–1.904B、收入 $1.732–1.734B、FCF $332–342M。未查到一致预期数字，无法比较。",
+ "kpis": [
+  {
+   "name": "收入",
+   "value": "$461.5M（+32%）",
+   "note": "订阅收入 $439.4M（+31%）；剔除 material rights 约 +40%"
+  },
+  {
+   "name": "订阅 ARR",
+   "value": "$1.78B（+32%）",
+   "note": "上季 +33%"
+  },
+  {
+   "name": "净新增订阅 ARR",
+   "value": "+25% YoY（约 $118M）",
+   "note": "美元数为二手来源推算，上季同比 +35%"
+  },
+  {
+   "name": "Cloud ARR",
+   "value": "$1.59B（+36%）",
+   "note": "调整后净新增 Cloud ARR +17%"
+  },
+  {
+   "name": "ARR≥$100K 客户",
+   "value": "3,206（+22%）",
+   "note": "上季 3,084"
+  },
+  {
+   "name": "非 GAAP 营业利润",
+   "value": "$52.7M（约 11.4%）",
+   "note": "按总收入推算"
+  },
+  {
+   "name": "订阅 ARR 贡献利润率",
+   "value": "16.4%",
+   "note": "去年同期 10.3%"
+  },
+  {
+   "name": "FCF",
+   "value": "$96.3M（21%）",
+   "note": "经营现金流 $112.3M"
+  }
+ ],
+ "checks": [
+  {
+   "criterion": "订阅 ARR 净新增同比回升",
+   "pass": false,
+   "actual": "净新增订阅 ARR 同比 +25%（约 $118M vs 约 $94M），低于上季 +35%，增速放缓；绝对额环比从约 $96M 增至约 $118M"
+  }
+ ],
+ "verdict": "fail",
+ "verdict_reason": "净新增 ARR 同比增速由 +35% 降至 +25%，未满足“回升”；ARR 增速 32%（上季 33%）微降，Q4 收入指引环比下滑，尽管全年指引上调、FCF 强劲。",
+ "summary_zh": "Rubrik 在 11 月 30 日盘后公布 FY27 Q3：收入 $461.5M（+32%），订阅 ARR $1.78B（+32%），Cloud ARR $1.59B（+36%）。ARR 是衡量订阅业务规模的核心指标，增速较上季的 33% 略有下降。关键的净新增订阅 ARR 同比 +25%（约 $118M），低于上季 +35% 的增速，所以“净新增回升”这一检验未通过；不过绝对额环比有所增加。盈利与现金流较好：非 GAAP 营业利润率约 11.4%，FCF $96.3M（利润率 21%，上季 $65.7M），订阅 ARR 贡献利润率 16.4%。≥$100K 客户 3,206 家（+22%）。指引方面，全年 ARR、收入、FCF 均上调，但 Q4 收入指引 $456–458M 低于 Q3，公司归因于 APAC 硬件业务退出、私有云收入下降和 material rights 递减。盘后股价下跌。管理层称 AI 同时改变攻防两端，主推 Agentic Cyber Resilience。未查到一致预期与评级变动。",
+ "cibr_takeaway": "财报前的两个看点中，FCF 明显改善，但净新增 ARR 同比增速并未回升（+35% → +25%），“二线平台验证”只得到部分支持：增长仍在 30% 以上，但动能有放缓迹象。基本面没有恶化到失效，但也没有提供支撑 12x EV/NTM Sales、约 230x 前瞻 P/E 的新增速证据，估值偏贵的问题没有缓解。",
+ "event_label": "RBRK FY27Q3 收入+32%，净新增ARR增速降至+25%，Q4指引低于Q3",
+ "sources": [
+  {
+   "title": "Rubrik 8-K Exhibit 99.1 新闻稿",
+   "url": "https://www.sec.gov/Archives/edgar/data/1943896/000194389626000063/rubrikinc-991pressrelease1.htm"
+  },
+  {
+   "title": "Business Wire via Morningstar",
+   "url": "https://www.morningstar.com/news/business-wire/20261130359394/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
+  },
+  {
+   "title": "BigGo Finance 电话会摘要",
+   "url": "https://finance.biggo.com/news/US_RBRK_2026-11-30"
+  }
+ ],
+ "unverified": [
+  "净新增订阅 ARR 美元数（约 $118M，仅二手来源，且为推算）",
+  "NRR 约 119%（仅二手来源）",
+  "一致预期（收入/ARR/EPS/指引）",
+  "券商评级变动",
+  "盘后跌幅百分比",
+  "下次财报日期",
+  "cRPO/RPO 未披露",
+  "NTM 收入估计"
+ ],
+ "watch": [
+  {
+   "name": "订阅 ARR",
+   "value": "$1.78B（+32%）",
+   "where": "新闻稿"
+  },
+  {
+   "name": "净新增订阅 ARR",
+   "value": "约 $118M（+25%）",
+   "where": "二手报道",
+   "note": "新闻稿仅披露 +25% 同比；美元数来自 BigGo 电话会摘要，与 ARR 差额（$1.78B−$1.66B≈$120M）大致吻合"
+  },
+  {
+   "name": "订阅净留存率",
+   "value": "约 119%（同比持平）",
+   "where": "二手报道",
+   "note": "CFO 称将随规模扩大进一步回落；未在官方材料中核实"
+  },
+  {
+   "name": "订阅 ARR ≥$100K 的客户数",
+   "value": "3,206（+22%）",
+   "where": "新闻稿"
+  },
+  {
+   "name": "自由现金流",
+   "value": "$96.3M（+47% 环比；利润率 21%）",
+   "where": "新闻稿",
+   "note": "上季 $65.7M"
+  }
+ ],
+ "watch_read": "ARR 与大客户数稳步增长，FCF 环比大增；但净新增 ARR 同比增速由 +35% 降至 +25%，NRR 约持平略有回落预期，增长动能放缓。",
+ "extracted_at": "2026-12-01 11:29",
+ "model": "sonnet"
+}
