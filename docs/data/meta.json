@@ -1,6 +1,6 @@
 {
  "asof": "2026-11-27",
- "generated_at": "2026-12-01 03:28 UTC",
+ "generated_at": "2026-12-01 03:29 UTC",
  "window_start": "2025-11-28",
  "ytd_start": "2026-01-02",
  "n_days": 500,
@@ -43,7 +43,9 @@
   }
  },
  "narrative_date": "2026-11-19",
- "earnings_since_narrative": [],
+ "earnings_since_narrative": [
+  "RBRK"
+ ],
  "fundamentals_asof": "2026-11-06",
  "holdings_asof": "2026-10-30",
  "zones_asof": "2026-11-03",
@@ -75,6 +77,11 @@
    "kind": "cal",
    "level": "warning",
    "text": "2026-12-03 S FQ3（日期已确认）：净新增 ARR 是否回升"
+  },
+  {
+   "kind": "earn",
+   "level": "serious",
+   "text": "RBRK FY27 Q3 财报对照：未通过（1 项标准通过 0 项）。RBRK FY27Q3 收入+32%，净新增ARR增速降至+25%，Q4指引低于Q3"
   },
   {
    "kind": "data",
