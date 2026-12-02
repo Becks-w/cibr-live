@@ -29,6 +29,19 @@
    "date_source": "公司新闻稿 2026-11-03：11-18 周三盘后，4:30pm ET 网络直播"
   },
   {
+   "date": "2026-11-23",
+   "ticker": "CRWD",
+   "event": "CRWD FQ3（盘后）",
+   "watch": "净新增 ARR 指引 $343-347M 是否达成、Flex ARR",
+   "impact": "市场对 CRWD 的 36x 定价全系于净新增 ARR 的加速",
+   "criteria": [
+    "净新增 ARR ≥ $343M",
+    "ARR 增速 ≥ 25%",
+    "FY27 指引上调"
+   ],
+   "date_source": "自动核对 2026-12-02：公司公告（财报已发布）；原记 2026-12-01"
+  },
+  {
    "date": "2026-11-30",
    "ticker": "RBRK",
    "event": "RBRK FQ3（日期已确认）",
@@ -51,19 +64,6 @@
     "非 GAAP 营业利润率 ≥ 28%"
    ],
    "date_source": "公司新闻稿 2026-11-02：12-01 周二盘后，5:00pm ET 网络直播"
-  },
-  {
-   "date": "2026-12-01",
-   "ticker": "CRWD",
-   "event": "CRWD FQ3（盘后）",
-   "watch": "净新增 ARR 指引 $343-347M 是否达成、Flex ARR",
-   "impact": "市场对 CRWD 的 36x 定价全系于净新增 ARR 的加速",
-   "criteria": [
-    "净新增 ARR ≥ $343M",
-    "ARR 增速 ≥ 25%",
-    "FY27 指引上调"
-   ],
-   "date_source": "公司新闻稿 2026-11-04：12-01 周二盘后，5:00pm ET 电话会"
   },
   {
    "date": "2026-12-02",

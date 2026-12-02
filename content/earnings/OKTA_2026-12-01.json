@@ -1,0 +1,155 @@
+{
+ "reported": true,
+ "report_timing": "after_close",
+ "ticker": "OKTA",
+ "date": "2026-12-01",
+ "report_date": "2026-12-01",
+ "quarter": "FY27 Q3",
+ "revenue_b": 0.834,
+ "rev_yoy_pct": 12,
+ "op_margin_pct": 27,
+ "fcf_margin_pct": 27,
+ "ntm_rev_b": null,
+ "reaction_pct": null,
+ "reaction_date": null,
+ "guide": "FQ4 收入 $837–841M（+10–11%）、cRPO +12–13%（$2.818–2.828B）、非 GAAP 营业利润率 24–25%；FY27 收入上调至 $3.241–3.245B（+11%）。分析师称 cRPO 指引“略偏失望”（较 Q3 的 +15% 放缓）。一致预期具体数字未核实。",
+ "kpis": [
+  {
+   "name": "收入",
+   "value": "$834M（+12%）",
+   "note": "订阅收入 $819M（+13%）；与一致预期的比较各来源不一致（$816M 或 $838M）"
+  },
+  {
+   "name": "cRPO",
+   "value": "$2.671B（+15%）",
+   "note": "上季 +14%"
+  },
+  {
+   "name": "RPO",
+   "value": "$5.019B（+17%）",
+   "note": "首次突破 $50 亿"
+  },
+  {
+   "name": "非 GAAP 营业利润率",
+   "value": "27%",
+   "note": "营业利润 $223M；上季 28%"
+  },
+  {
+   "name": "FCF",
+   "value": "$225M（27%）",
+   "note": "经营现金流 $230M"
+  },
+  {
+   "name": "新产品占签单",
+   "value": "&gt;30%",
+   "note": "Identity Governance 贡献最大"
+  },
+  {
+   "name": "AI 客户数",
+   "value": "同比增长超 1 倍",
+   "note": "管理层称 AI 收入尚不重大"
+  }
+ ],
+ "checks": [
+  {
+   "criterion": "cRPO 增速 ≥ 12%",
+   "pass": true,
+   "actual": "+15%（$2.671B）"
+  },
+  {
+   "criterion": "FQ4 cRPO 指引 ≥ 11%",
+   "pass": true,
+   "actual": "+12–13%（下限 12%）"
+  },
+  {
+   "criterion": "非 GAAP 营业利润率 ≥ 28%",
+   "pass": false,
+   "actual": "27%（FQ4 指引 24–25%，FY27 26%）"
+  }
+ ],
+ "verdict": "mixed",
+ "verdict_reason": "cRPO 增速与 FQ4 cRPO 指引都达标，但非 GAAP 营业利润率 27% 低于 28% 门槛，且 FQ4 利润率指引降至 24–25%。增长指标没有任何一项未通过，所以判 mixed。",
+ "summary_zh": "Okta 在 12 月 1 日盘后公布 FY27 Q3：收入 $834M（+12%），订阅收入 +13%；cRPO（未来 12 个月将确认的合同收入）$2.671B，+15%，比上季的 +14% 更快；总 RPO 首次超过 $50 亿（+17%）。非 GAAP 营业利润率 27%，低于上季 28%；FCF $225M，利润率 27%。管理层称签下公司史上最大和第二大两笔订单，其中第二大订单含 Okta for AI Agents，新产品占签单 30% 以上。但指引偏谨慎：FQ4 cRPO 增速降到 12–13%，营业利润率指引 24–25%，因为要加大销售和研发投入，Oppenheimer 等分析师认为 cRPO 指引略偏失望。管理层也承认 AI 产品收入“尚不重大”，AI 客户数则翻倍。全年收入指引上调至 $3.241–3.245B。盘后股价有下跌迹象，但幅度未确认。",
+ "cibr_takeaway": "基本面没有恶化：cRPO 加速到 +15%，达到财报前 ≥12% 的看点，FQ4 指引也守住 12–13%；但利润率降至 27% 且指引再降，说明增长是靠加大投入换来的。AI Agent 身份产品只披露“客户数翻倍”和一笔 Fortune 100 的数百万美元订单，没有单独的收入或客户绝对数，“身份叙事能否兑现”仍只有早期证据。估值问题没有缓解：EV/NTM Sales 约 10.1x、前瞻 P/E 约 50x 的前提是增长维持，而 cRPO 指引放缓和利润率下调正对着这个前提；真实的股价反应要等 12/2 收盘数据。",
+ "event_label": "OKTA FQ3 收入 +12%、cRPO +15%，但 FQ4 cRPO 指引放缓至 12–13%",
+ "analyst_actions": "未查到评级变动；Oppenheimer、Raymond James 分析师在电话会上质疑 cRPO 指引偏弱。",
+ "mgmt_ai_comment": "CEO McKinnon：“IT 栈的每一层都在 agent 化，没有单一厂商能独自保护。”称 agent 身份长期“可能比公司现有任何业务都大”；同时承认当前增长动力“并非来自 AI 产品”，AI 收入尚不重大。Okta for AI Agents 4/30 起 GA，Agent SSO 对现有 SSO 客户免费，Auth for Personal Agents 处于 beta。",
+ "sources": [
+  {
+   "title": "Okta Q3 FY27 results (Yahoo Finance, press release)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/okta-announces-third-quarter-fiscal-210100811.html"
+  },
+  {
+   "title": "Okta Announces Q3 FY27 Results (BusinessWire)",
+   "url": "https://www.businesswire.com/news/home/20261201745011/en/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results"
+  },
+  {
+   "title": "Okta Q3 call transcript summary (gloom.sh)",
+   "url": "https://gloom.sh/stocks/okta/transcripts/q3-2027"
+  },
+  {
+   "title": "Okta Q3 FY27 earnings call (BigGo Finance)",
+   "url": "https://finance.biggo.com/news/US_OKTA_2026-12-01"
+  },
+  {
+   "title": "Okta Q3 call: CFO says growth is top priority (Futu)",
+   "url": "https://news.futunn.com/en/post/1006177637/okta-q3-earnings-call-cfo-says-growth-is-top-priority"
+  },
+  {
+   "title": "Okta Q3 FY27 EPS beats, revenue (GuruFocus)",
+   "url": "https://www.gurufocus.com/news/9233428/okta-okta-q3-fy2027-eps-of-067-beats-estimates-revenue-of-834m-misses"
+  }
+ ],
+ "unverified": [
+  "一致预期收入（来源互相矛盾：$816M 与 $838M）",
+  "FQ4/FY 指引与一致预期的比较",
+  "净留存率绝对值（只说“提高 2 个百分点”，未给数值）",
+  "合同额 &gt;$100K 的客户数（本季未找到）",
+  "盘后股价涨跌幅",
+  "券商评级变动",
+  "NTM 收入估计",
+  "下次财报日期",
+  "AI Agent 身份产品的收入或签单金额"
+ ],
+ "watch": [
+  {
+   "name": "cRPO",
+   "value": "$2.671B（+15%）",
+   "where": "新闻稿",
+   "note": "上季 $2.585B（+14%）"
+  },
+  {
+   "name": "净留存率（过去 12 个月）",
+   "value": "未披露绝对值",
+   "where": "电话会",
+   "note": "CFO 称本季“提高约 2 个百分点”，预计本财年余下时间维持当前区间；上季 107%，若按此推算约 109%，属推算，未经公司确认"
+  },
+  {
+   "name": "合同额 &gt;$100K 的客户数",
+   "value": "未披露",
+   "where": "未披露",
+   "note": "本次来源只提到 &gt;$1M ACV 客户增长 20% 以上、客户总数超 2 万"
+  },
+  {
+   "name": "新产品占当季签单比重",
+   "value": "&gt;30%",
+   "where": "电话会",
+   "note": "上季约 30%；Identity Governance 最大贡献"
+  },
+  {
+   "name": "AI Agent 身份产品的收入或签单",
+   "value": "未披露",
+   "where": "未披露",
+   "note": "只披露 AI 客户数翻倍、一笔 Fortune 100 数百万美元投入，管理层称 AI 收入不重大"
+  },
+  {
+   "name": "非 GAAP 营业利润率",
+   "value": "27%",
+   "where": "新闻稿",
+   "note": "上季 28%；FQ4 指引 24–25%"
+  }
+ ],
+ "watch_read": "cRPO 增速从 14% 升到 15%，新产品占比维持 30% 以上，但利润率降 1 个点且 FQ4 指引再降，NRR 小幅回升，AI Agent 与 &gt;$100K 客户数仍无硬数据。",
+ "extracted_at": "2026-12-02 11:28",
+ "model": "sonnet"
+}

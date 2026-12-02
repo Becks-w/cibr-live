@@ -1,0 +1,156 @@
+{
+ "reported": true,
+ "report_timing": "pre_market",
+ "ticker": "CRWD",
+ "date": "2026-11-23",
+ "quarter": "FY27 Q3",
+ "report_date": "2026-11-23",
+ "reaction_date": "2026-11-23",
+ "reaction_pct": null,
+ "revenue_b": 1.58,
+ "rev_yoy_pct": 28,
+ "op_margin_pct": 26,
+ "fcf_margin_pct": 30,
+ "ntm_rev_b": null,
+ "guide": "Q4 收入 $1.638–1.644B；FY27 收入 $6.078–6.084B，FY27 净新增 ARR 增速指引上调 1,060bps 至中值 +45%（约 $1.461B）；指引不含 Zscaler 交易。查到的资料中没有 Q4/FY 指引对应的一致预期，无法比较。",
+ "kpis": [
+  {
+   "name": "期末 ARR",
+   "value": "$6.26B（+27%）",
+   "note": "新闻稿"
+  },
+  {
+   "name": "净新增 ARR",
+   "value": "$419.2M（+58%）",
+   "note": "历史最高，超出指引上沿 $70M 以上"
+  },
+  {
+   "name": "订阅收入",
+   "value": "$1.50B（+29%）",
+   "note": "新闻稿"
+  },
+  {
+   "name": "Falcon Flex ARR",
+   "value": "&gt;$2.79B（+100%）",
+   "note": "Flex 客户超过 4,000 家，本季净增 1,100+；电话会实录"
+  },
+  {
+   "name": "模块采用率 6/7/8+",
+   "value": "52% / 36% / 26%",
+   "note": "新闻稿"
+  },
+  {
+   "name": "RPO",
+   "value": "$11.7B（上年同期 $7.9B）",
+   "note": "出自二手报道，新闻稿未列"
+  },
+  {
+   "name": "非 GAAP EPS",
+   "value": "$0.34（上年 $0.24）",
+   "note": "LSEG 一致预期 $0.31"
+  },
+  {
+   "name": "Falcon Guardian ARR",
+   "value": "季后已超 $100M",
+   "note": "管理层口径"
+  }
+ ],
+ "checks": [
+  {
+   "criterion": "净新增 ARR ≥ $343M",
+   "pass": true,
+   "actual": "$419.2M，超过 $343M 门槛约 $76M"
+  },
+  {
+   "criterion": "ARR 增速 ≥ 25%",
+   "pass": true,
+   "actual": "+27%（$6.26B）"
+  },
+  {
+   "criterion": "FY27 指引上调",
+   "pass": true,
+   "actual": "FY27 净新增 ARR 增速指引上调 1,060bps 至中值 +45%；收入指引 $6.078–6.084B"
+  }
+ ],
+ "verdict": "pass",
+ "verdict_reason": "三项检验标准全部通过：净新增 ARR $419M、ARR 增速 27%、FY27 指引上调。股价反应因 Zscaler 收购而走弱，不影响经营指标的判定。",
+ "summary_zh": "CrowdStrike 的 FY27 Q3（截至 10 月 31 日）财报已在 11 月 23 日发布，原定 12 月 1 日的电话会取消。收入 $1.58B，同比 +28%，高于 LSEG 预期的 $1.53B。期末 ARR 为 $6.26B，同比 +27%。净新增 ARR 为 $419M，同比 +58%，创历史新高，超出公司指引上沿 $70M 以上。非 GAAP 营业利润率约 26%（上年同期 21%），自由现金流 $474M，利润率 30%。公司上调 FY27 净新增 ARR 增速指引至中值 +45%。同日公司宣布以全股票方式收购 Zscaler，估值约 $43.9B，每股 Zscaler 换 1.135 股 CRWD，预计在 FY28 下半年交割。CNBC 报道 CRWD 周一下跌约 9%，Zscaler 上涨近 18%。这个跌幅是开盘时的数字，不是收盘价，所以收盘涨跌幅留空。经营数据很强，市场反应主要由收购的价格和整合风险驱动。",
+ "cibr_takeaway": "基本面没有恶化，反而加速：财报前市场要求的净新增 ARR 加速已经兑现（$419M 对比指引 $343–347M），ARR 增速升至 27%，利润率和现金流同步改善。估值问题没有消失，只是换了形式：36x 的定价原本全系于净新增 ARR 加速，现在这个条件达成，但全股票收购 Zscaler 带来摊薄、整合和监管的新不确定性，指引也不含该交易。CIBR 观察区尚未触及，这份财报本身没有改变这一点。",
+ "event_label": "CRWD FY27Q3 净新增ARR $419M创纪录，同日宣布$43.9B收购ZS",
+ "analyst_actions": "JPMorgan 维持 Overweight，目标价上调至 $240；Wedbush 维持 Outperform，目标价 $250，并列入 Best Ideas；Evercore ISI 维持 In Line，目标价 $210；Bernstein SocGen 维持 Market Perform，目标价下调至 $174。以上来自二手报道，目标价未逐一核对原始研报。",
+ "mgmt_ai_comment": "CEO Kurtz 称 Falcon 是&quot;智能体时代的安全操作系统&quot;；管理层称 AI 正在推动创纪录的需求，企业部署 AI 前必须先做安全。Falcon Guardian（保护 AI 智能体）ARR 环比翻倍以上，季后超过 $100M。收购 Zscaler 的逻辑也是在端点、云、网络上保护 AI 智能体。",
+ "watch": [
+  {
+   "name": "期末 ARR",
+   "value": "$6.26B（+27%）",
+   "where": "新闻稿",
+   "note": "上一季 $5.84B（+25%）"
+  },
+  {
+   "name": "净新增 ARR",
+   "value": "$419M（+58%）",
+   "where": "新闻稿",
+   "note": "上一季 $333M（+51%）"
+  },
+  {
+   "name": "买 6 / 7 / 8 个以上模块的客户占比",
+   "value": "52% / 36% / 26%",
+   "where": "新闻稿",
+   "note": "上一季 51% / 35% / 26%"
+  },
+  {
+   "name": "Falcon Flex 客户的期末 ARR",
+   "value": "&gt;$2.79B（+100%）",
+   "where": "电话会",
+   "note": "出自电话会实录的二手转载；上一季 &gt;$2.29B（+101%）"
+  },
+  {
+   "name": "毛留存率",
+   "value": "未披露",
+   "where": "未披露",
+   "note": "管理层只说毛留存和净留存连续第二个季度改善，没有给数字"
+  },
+  {
+   "name": "自由现金流利润率",
+   "value": "30%（上年同期 24%）",
+   "where": "新闻稿",
+   "note": "FCF $474.4M；上一季 26%"
+  }
+ ],
+ "watch_read": "ARR 增速从 25% 升到 27%，净新增 ARR 从 $333M 升到 $419M，FCF 利润率从 26% 升到 30%；模块采用率仅小幅上升，毛留存仍无具体数字。",
+ "sources": [
+  {
+   "title": "CrowdStrike 8-K Exhibit 99.1（FY27 Q3 新闻稿）",
+   "url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm"
+  },
+  {
+   "title": "CrowdStrike FY27 Q3 电话会实录（TradingKey）",
+   "url": "https://www.tradingkey.com/news/transcripts/262329136-"
+  },
+  {
+   "title": "CNBC：CrowdStrike 收购 Zscaler",
+   "url": "https://www.cnbc.com/2026/11/23/crowdstrike-zscaler-aquisition-ai-cyberattacks.html"
+  },
+  {
+   "title": "Benzinga：分析师评论",
+   "url": "https://www.benzinga.com/analyst-stock-ratings/price-target/26/11/63606666/crowdstrikes-record-q3-meets-a-43-9-billion-test-analysts-weigh-zscaler-deal"
+  },
+  {
+   "title": "BigGo Finance：财报摘要",
+   "url": "https://finance.biggo.com/news/US_CRWD_2026-11-23"
+  }
+ ],
+ "unverified": [
+  "财报后首个完整交易日（2026-11-23）的收盘涨跌幅：只查到 CNBC 的“下跌约 9%”，且来自开盘报道，未确认收盘值，故填 null",
+  "发布时点：新闻稿未明说。电话会为太平洋时间 5:00（美东 8:00），且 CNBC 稿件在 9:38 引用开盘价，故判断为盘前",
+  "FY27 Q4 / 全年收入指引对应的一致预期：未查到",
+  "RPO $11.7B（上年同期 $7.9B）：只有 BigGo 二手报道，新闻稿未列",
+  "毛留存率、净留存率（NRR）数值与大客户数：未披露具体数字",
+  "下一次财报日期（FY27 Q4，预计 2027 年 3 月初）：未查到公司官方公布",
+  "NTM 收入估计：缺少一致预期，无法拼接",
+  "券商目标价来自 Benzinga / Investing.com / Yahoo Finance 二手摘要，未逐一核对原始研报",
+  "FY27 净新增 ARR 约 $1.461B 为二手报道换算值，新闻稿只给了增速"
+ ],
+ "extracted_at": "2026-12-02 11:30",
+ "model": "sonnet"
+}
