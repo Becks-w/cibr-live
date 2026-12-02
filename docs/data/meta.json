@@ -1,15 +1,15 @@
 {
- "asof": "2026-11-30",
- "generated_at": "2026-12-01 06:17 UTC",
+ "asof": "2026-12-01",
+ "generated_at": "2026-12-02 03:13 UTC",
  "window_start": "2025-12-01",
  "ytd_start": "2026-01-02",
- "n_days": 500,
+ "n_days": 501,
  "sources": {
-  "gateway": "connected",
+  "gateway": "down",
   "counts": {
    "yahoo": 29
   },
-  "fetched_at": "2026-12-01 06:17 UTC",
+  "fetched_at": "2026-12-02 03:13 UTC",
   "per_ticker": {
    "CIBR": "yahoo",
    "HACK": "yahoo",
@@ -55,43 +55,13 @@
  "alerts": [
   {
    "kind": "move",
-   "level": "good",
-   "text": "CIBR 单日 +3.6%（SMH +2.1%、QQQ +1.1%、IGV +1.3%）；当日成交量 2.78 百万股，为前 20 个交易日日均成交量（2.48 百万股）的 1.12 倍（温和放量；Yahoo 全市场口径）"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "CRWD 单日 +8.3%"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "PANW 单日 +10.1%"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "ZS 单日 +8.8%"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "NET 单日 +11.8%"
+   "level": "serious",
+   "text": "RBRK 单日 -13.6%"
   },
   {
    "kind": "zone",
    "level": "good",
    "text": "CIBR 收复 101：回撤结束条件触发"
-  },
-  {
-   "kind": "cal",
-   "level": "warning",
-   "text": "2026-12-01 OKTA FQ3（盘后）：cRPO 增速 ≥ 12%、AI Agent 身份产品的客户数"
-  },
-  {
-   "kind": "cal",
-   "level": "warning",
-   "text": "2026-12-01 CRWD FQ3（盘后）：净新增 ARR 指引 $343-347M 是否达成、Flex ARR"
   },
   {
    "kind": "cal",
@@ -107,6 +77,11 @@
    "kind": "earn",
    "level": "serious",
    "text": "RBRK FY27 Q3 财报对照：未通过（1 项标准通过 0 项）。RBRK FY27Q3 收入+32%，净新增ARR增速降至+25%，Q4指引低于Q3"
+  },
+  {
+   "kind": "data",
+   "level": "warning",
+   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
   }
  ],
  "archives": [
@@ -129,6 +104,7 @@
   "2026-11-24",
   "2026-11-25",
   "2026-11-27",
-  "2026-11-30"
+  "2026-11-30",
+  "2026-12-01"
  ]
 }
