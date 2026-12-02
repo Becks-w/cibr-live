@@ -1,6 +1,6 @@
 {
  "asof": "2026-12-01",
- "generated_at": "2026-12-02 03:13 UTC",
+ "generated_at": "2026-12-02 03:30 UTC",
  "window_start": "2025-12-01",
  "ytd_start": "2026-01-02",
  "n_days": 501,
@@ -44,6 +44,8 @@
  },
  "narrative_date": "2026-11-19",
  "earnings_since_narrative": [
+  "CRWD",
+  "OKTA",
   "RBRK"
  ],
  "fundamentals_asof": "2026-11-06",
@@ -75,8 +77,18 @@
   },
   {
    "kind": "earn",
+   "level": "warning",
+   "text": "OKTA FY27 Q3 财报对照：部分通过（3 项标准通过 2 项）。OKTA FQ3 收入 +12%、cRPO +15%，但 FQ4 cRPO 指引放缓至 12–13%"
+  },
+  {
+   "kind": "earn",
    "level": "serious",
    "text": "RBRK FY27 Q3 财报对照：未通过（1 项标准通过 0 项）。RBRK FY27Q3 收入+32%，净新增ARR增速降至+25%，Q4指引低于Q3"
+  },
+  {
+   "kind": "earn",
+   "level": "good",
+   "text": "CRWD FY27 Q3 财报对照：通过（3 项标准通过 3 项）。CRWD FY27Q3 净新增ARR $419M创纪录，同日宣布$43.9B收购ZS"
   },
   {
    "kind": "data",
