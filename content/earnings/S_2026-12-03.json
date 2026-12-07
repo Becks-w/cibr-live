@@ -1,0 +1,144 @@
+{
+ "reported": true,
+ "report_timing": "after_close",
+ "ticker": "S",
+ "date": "2026-12-03",
+ "quarter": "FY27 Q3",
+ "report_date": "2026-12-03",
+ "reaction_date": "2026-12-04",
+ "reaction_pct": null,
+ "revenue_b": 0.3147,
+ "rev_yoy_pct": 22,
+ "op_margin_pct": 14.4,
+ "fcf_margin_pct": 9,
+ "ntm_rev_b": null,
+ "guide": "Q4 收入指引 $326M（约 +20%），与一致预期基本持平；FY27 收入上调至约 $1.209B（原 $1.202–1.207B，高于一致预期约 $1.20B），非 GAAP 营业利润上调至 $132M（原 $124–128M），EPS 上调至 $0.34（一致预期约 $0.32）。",
+ "kpis": [
+  {
+   "name": "收入",
+   "value": "$314.7M（+22%）",
+   "note": "高于 FactSet 一致预期 $310.2M"
+  },
+  {
+   "name": "ARR",
+   "value": "$1,276.1M（+21%）",
+   "note": "增速由 Q2 的 22% 降至 21%"
+  },
+  {
+   "name": "净新增 ARR",
+   "value": "$58M（Q3 纪录）",
+   "note": "高于 Q2 的 $56M；管理层称连续第 6 个季度同比增长，TTM 约 +13%；去年同期绝对值未查到"
+  },
+  {
+   "name": "ARR≥$100K 客户",
+   "value": "1,754（+12%）",
+   "note": "净增 39 个；增速由 13% 降至 12%"
+  },
+  {
+   "name": "非 GAAP 营业利润率",
+   "value": "14.4%",
+   "note": "去年同期 6.8%，公司称为纪录"
+  },
+  {
+   "name": "自由现金流利润率",
+   "value": "9%",
+   "note": "FCF 约 $27.9M，同比 +75%"
+  },
+  {
+   "name": "RPO",
+   "value": "$2.2B（+68%）",
+   "note": "二手来源，Q2 为 +45%"
+  },
+  {
+   "name": "回购",
+   "value": "$300M 授权",
+   "note": "董事会新批"
+  }
+ ],
+ "checks": [
+  {
+   "criterion": "净新增 ARR 同比回升",
+   "pass": null,
+   "actual": "Q3 净新增 ARR $58M，创 Q3 纪录，高于 Q2 的 $56M；管理层称连续第 6 个季度同比增长，TTM 约 +13%。但没查到去年同期的净新增 ARR 数字，无法确认本季同比增速是否高于上季的 +4%。按 ARR 倒推去年同期约 $55–57M，则本季同比仅约 +2–5%，不足以认定「回升」。"
+  }
+ ],
+ "verdict": "mixed",
+ "verdict_reason": "收入增速持平 22%、指引上调、利润率大幅改善；但 ARR 增速继续放缓到 21%，净新增 ARR 同比增速的回升无法验证（去年同期数字缺失）。",
+ "summary_zh": "SentinelOne 在 12 月 3 日盘后发布 FY27 Q3：收入 $314.7M，同比 +22%，高于一致预期 $310.2M；ARR（年化经常性收入）$1,276M，同比 +21%，增速比上季的 22% 又降了一点。净新增 ARR $58M，是 Q3 历史新高，也高于上季 $56M，管理层称这是连续第 6 个季度同比增长。但去年同期的绝对值没披露，所以「同比回升」没法直接确认。盈利改善明显：非 GAAP 营业利润率 14.4%（去年同期 6.8%），FCF 利润率 9%。销售费用占收入比从 39% 降到 31%，CFO 归因于 AI 提升销售和续约效率。全年指引上调：收入约 $1.209B，营业利润 $132M；Q4 收入指引 $326M，与预期持平。公司还新增 $300M 回购。财报后盘前股价涨约 10–14%，TD Cowen 和 Jefferies 把目标价上调到 $35，Wells Fargo 上调到 $28。12/4 的收盘涨幅没有可靠来源，留空。",
+ "cibr_takeaway": "基本面没有恶化：收入增速持平，利润率和现金流明显改善，指引上调，对「二线平台验证」是正面证据。但 ARR 增速仍在缓慢下行（23%→22%→21%），净新增 ARR 的同比回升缺少去年同期数字佐证，增长质量只能算部分验证。财报前 EV/NTM Sales 约 8.7x、前瞻 P/E 约 80x，股价大涨后估值只会更高，「贵不贵」的问题没有缓解；CIBR 距观察区仍远，框架无变化。",
+ "event_label": "S FY27Q3 收入 +22%、上调全年指引，盘前涨约 10–14%",
+ "mgmt_ai_comment": "CEO Weingarten：「AI 正在改变攻击方式，也扩大了企业需要保护的范围」，称公司定位为「AI for Security 与 Security for AI」的领导者。公司推出 Agentic Detection and Response 和 Autonomous SOC，并加大 agentic 与 AI 安全的研发投入。CFO 称 AI 提升了销售、营销和续约效率，销售费用率由 39% 降到 31%。管理层也提到前沿 AI 实验室正在进入漏洞与代码安全领域（来自二手来源 Finviz/Earnings Whispers 摘要）。",
+ "analyst_actions": "TD Cowen 目标价 $29→$35，维持 Buy；Jefferies $30→$35，维持 Buy；Wells Fargo $22→$28，维持 Equal Weight；Cantor 评论积极（来自 TheStreet 搜索摘要，未直接核对原文）。",
+ "sources": [
+  {
+   "title": "SentinelOne 8-K Ex.99.1 Q3 FY27",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001583708/000158370826000062/sentineloneq327exhibit991.htm"
+  },
+  {
+   "title": "StockAnalysis: Q3 revenue grows 22%, raises outlook",
+   "url": "https://stockanalysis.com/news/sentinelone-q3-fy2027-earnings-outlook-raised/"
+  },
+  {
+   "title": "Finviz: shares surge 13%",
+   "url": "https://finviz.com/news/430124/sentinelone-shares-surge-13-as-third-quarter-earnings-exceed-estimates-and-full-year-outlook-improves"
+  },
+  {
+   "title": "Finviz/Earnings Whispers: margin leverage outruns cooling ARR growth",
+   "url": "https://finviz.com/news/430079/sentinelone-beats-and-raises-again-as-margin-leverage-outruns-slowly-cooling-arr-growth"
+  },
+  {
+   "title": "Unusual Whales: Dec 4 mover",
+   "url": "https://unusualwhales.com/news/sentinelone-stock-jumps-raised-outlook-fiscal-third-quarter-2026-12-04"
+  },
+  {
+   "title": "SentinelOne Q3 FY26 press release (prior-year comparison)",
+   "url": "https://investors.sentinelone.com/press-releases/news-details/2025/SentinelOne-Announces-Third-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx"
+  }
+ ],
+ "unverified": [
+  "12/4 收盘涨跌幅：Unusual Whales 的 $30.81（+15.9%）实为早盘 9:39 的价格，其他来源只有盘前 +10–14%，未找到收盘价",
+  "去年同期（Q3 FY26）净新增 ARR 绝对值与本季同比增速",
+  "净新增 ARR $58M 的出处是二手报道（Earnings Whispers/Finviz），新闻稿未量化",
+  "RPO $2.2B（+68%）仅来自二手来源",
+  "NRR、cRPO 未查到",
+  "券商评级/目标价变动来自搜索摘要，未核对原文",
+  "下次财报日期未查到公司官方公布",
+  "NTM 收入未估算",
+  "FY27 收入一致预期 ~$1.20B 来自 Finviz 单一来源"
+ ],
+ "watch": [
+  {
+   "name": "ARR",
+   "value": "$1,276.1M（+21%）",
+   "where": "新闻稿",
+   "note": "上季 $1,218M（+22%），环比增 $58M"
+  },
+  {
+   "name": "净新增 ARR",
+   "value": "$58M（同比未披露）",
+   "where": "二手报道",
+   "note": "Q3 纪录，上季 $56M（+4%）；去年同期绝对值未查到，管理层称连续第 6 个季度同比增长"
+  },
+  {
+   "name": "ARR ≥$100K 的客户数",
+   "value": "1,754（+12%）",
+   "where": "新闻稿",
+   "note": "上季 1,715（+13%），净增 39 个"
+  },
+  {
+   "name": "非 GAAP 营业利润率",
+   "value": "14.4%（去年同期 6.8%）",
+   "where": "新闻稿",
+   "note": "上季 10%"
+  },
+  {
+   "name": "自由现金流利润率",
+   "value": "9%（去年同期 6%）",
+   "where": "新闻稿",
+   "note": "上季 -5%；FCF 约 $27.9M"
+  }
+ ],
+ "watch_read": "净新增 ARR 小幅升至 $58M，但 ARR 增速降到 21%、$100K 客户增速降到 12%；利润率和现金流明显改善，增长在放缓，盈利在改善。",
+ "extracted_at": "2026-12-07 19:11",
+ "model": "sonnet"
+}
