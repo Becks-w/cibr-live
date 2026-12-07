@@ -1,45 +1,45 @@
 {
- "asof": "2026-12-01",
- "generated_at": "2026-12-03 07:08 UTC",
- "window_start": "2025-12-01",
+ "asof": "2026-12-04",
+ "generated_at": "2026-12-07 11:09 UTC",
+ "window_start": "2025-12-04",
  "ytd_start": "2026-01-02",
  "n_days": 501,
  "sources": {
-  "gateway": "down",
+  "gateway": "connected",
   "counts": {
-   "stale": 29
+   "yahoo": 29
   },
-  "fetched_at": "2026-12-03 06:00 UTC",
+  "fetched_at": "2026-12-07 11:09 UTC",
   "per_ticker": {
-   "CIBR": "stale:yahoo",
-   "HACK": "stale:yahoo",
-   "BUG": "stale:yahoo",
-   "IGV": "stale:yahoo",
-   "SMH": "stale:yahoo",
-   "SOXX": "stale:yahoo",
-   "QQQ": "stale:yahoo",
-   "SPY": "stale:yahoo",
-   "NVDA": "stale:yahoo",
-   "AVGO": "stale:yahoo",
-   "CRWD": "stale:yahoo",
-   "PANW": "stale:yahoo",
-   "FTNT": "stale:yahoo",
-   "ZS": "stale:yahoo",
-   "NET": "stale:yahoo",
-   "OKTA": "stale:yahoo",
-   "S": "stale:yahoo",
-   "CHKP": "stale:yahoo",
-   "GEN": "stale:yahoo",
-   "TENB": "stale:yahoo",
-   "RBRK": "stale:yahoo",
-   "QLYS": "stale:yahoo",
-   "AKAM": "stale:yahoo",
-   "FFIV": "stale:yahoo",
-   "CSCO": "stale:yahoo",
-   "DDOG": "stale:yahoo",
-   "SNOW": "stale:yahoo",
-   "^VIX": "stale:yahoo",
-   "^TNX": "stale:yahoo"
+   "CIBR": "yahoo",
+   "HACK": "yahoo",
+   "BUG": "yahoo",
+   "IGV": "yahoo",
+   "SMH": "yahoo",
+   "SOXX": "yahoo",
+   "QQQ": "yahoo",
+   "SPY": "yahoo",
+   "NVDA": "yahoo",
+   "AVGO": "yahoo",
+   "CRWD": "yahoo",
+   "PANW": "yahoo",
+   "FTNT": "yahoo",
+   "ZS": "yahoo",
+   "NET": "yahoo",
+   "OKTA": "yahoo",
+   "S": "yahoo",
+   "CHKP": "yahoo",
+   "GEN": "yahoo",
+   "TENB": "yahoo",
+   "RBRK": "yahoo",
+   "QLYS": "yahoo",
+   "AKAM": "yahoo",
+   "FFIV": "yahoo",
+   "CSCO": "yahoo",
+   "DDOG": "yahoo",
+   "SNOW": "yahoo",
+   "^VIX": "yahoo",
+   "^TNX": "yahoo"
   }
  },
  "narrative_date": "2026-11-19",
@@ -57,43 +57,18 @@
  "alerts": [
   {
    "kind": "move",
-   "level": "serious",
-   "text": "RBRK 单日 -13.6%"
+   "level": "good",
+   "text": "FTNT 单日 +8.3%"
+  },
+  {
+   "kind": "move",
+   "level": "good",
+   "text": "S 单日 +20.0%"
   },
   {
    "kind": "zone",
    "level": "good",
    "text": "CIBR 收复 101：回撤结束条件触发"
-  },
-  {
-   "kind": "cal",
-   "level": "warning",
-   "text": "2026-12-03 S FQ3（日期已确认）：净新增 ARR 是否回升"
-  },
-  {
-   "kind": "earn",
-   "level": "warning",
-   "text": "OKTA FY27 Q3 财报对照：部分通过（3 项标准通过 2 项）。OKTA FQ3 收入 +12%、cRPO +15%，但 FQ4 cRPO 指引放缓至 12–13%"
-  },
-  {
-   "kind": "earn",
-   "level": "serious",
-   "text": "RBRK FY27 Q3 财报对照：未通过（1 项标准通过 0 项）。RBRK FY27Q3 收入+32%，净新增ARR增速降至+25%，Q4指引低于Q3"
-  },
-  {
-   "kind": "earn",
-   "level": "good",
-   "text": "CRWD FY27 Q3 财报对照：通过（3 项标准通过 3 项）。CRWD FY27Q3 净新增ARR $419M创纪录，同日宣布$43.9B收购ZS"
-  },
-  {
-   "kind": "data",
-   "level": "warning",
-   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
-  },
-  {
-   "kind": "data",
-   "level": "critical",
-   "text": "IBKR 与 Yahoo 今日都取不到行情，页面仍停留在 2026-12-01 收盘；14:00 会自动补跑"
   }
  ],
  "archives": [
@@ -117,6 +92,7 @@
   "2026-11-25",
   "2026-11-27",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-04"
  ]
 }
