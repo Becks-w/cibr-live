@@ -1,45 +1,45 @@
 {
  "asof": "2026-12-04",
- "generated_at": "2026-12-07 11:11 UTC",
+ "generated_at": "2026-12-08 05:08 UTC",
  "window_start": "2025-12-04",
  "ytd_start": "2026-01-02",
  "n_days": 501,
  "sources": {
-  "gateway": "connected",
+  "gateway": "down",
   "counts": {
-   "yahoo": 29
+   "stale": 29
   },
-  "fetched_at": "2026-12-07 11:09 UTC",
+  "fetched_at": "2026-12-08 05:07 UTC",
   "per_ticker": {
-   "CIBR": "yahoo",
-   "HACK": "yahoo",
-   "BUG": "yahoo",
-   "IGV": "yahoo",
-   "SMH": "yahoo",
-   "SOXX": "yahoo",
-   "QQQ": "yahoo",
-   "SPY": "yahoo",
-   "NVDA": "yahoo",
-   "AVGO": "yahoo",
-   "CRWD": "yahoo",
-   "PANW": "yahoo",
-   "FTNT": "yahoo",
-   "ZS": "yahoo",
-   "NET": "yahoo",
-   "OKTA": "yahoo",
-   "S": "yahoo",
-   "CHKP": "yahoo",
-   "GEN": "yahoo",
-   "TENB": "yahoo",
-   "RBRK": "yahoo",
-   "QLYS": "yahoo",
-   "AKAM": "yahoo",
-   "FFIV": "yahoo",
-   "CSCO": "yahoo",
-   "DDOG": "yahoo",
-   "SNOW": "yahoo",
-   "^VIX": "yahoo",
-   "^TNX": "yahoo"
+   "CIBR": "stale:yahoo",
+   "HACK": "stale:yahoo",
+   "BUG": "stale:yahoo",
+   "IGV": "stale:yahoo",
+   "SMH": "stale:yahoo",
+   "SOXX": "stale:yahoo",
+   "QQQ": "stale:yahoo",
+   "SPY": "stale:yahoo",
+   "NVDA": "stale:yahoo",
+   "AVGO": "stale:yahoo",
+   "CRWD": "stale:yahoo",
+   "PANW": "stale:yahoo",
+   "FTNT": "stale:yahoo",
+   "ZS": "stale:yahoo",
+   "NET": "stale:yahoo",
+   "OKTA": "stale:yahoo",
+   "S": "stale:yahoo",
+   "CHKP": "stale:yahoo",
+   "GEN": "stale:yahoo",
+   "TENB": "stale:yahoo",
+   "RBRK": "stale:yahoo",
+   "QLYS": "stale:yahoo",
+   "AKAM": "stale:yahoo",
+   "FFIV": "stale:yahoo",
+   "CSCO": "stale:yahoo",
+   "DDOG": "stale:yahoo",
+   "SNOW": "stale:yahoo",
+   "^VIX": "stale:yahoo",
+   "^TNX": "stale:yahoo"
   }
  },
  "narrative_date": "2026-11-19",
@@ -73,6 +73,11 @@
    "text": "CIBR 收复 101：回撤结束条件触发"
   },
   {
+   "kind": "cal",
+   "level": "warning",
+   "text": "2026-12-10 FOMC：市场定价 12 月加息概率约 79%；10 年期 4.9%"
+  },
+  {
    "kind": "earn",
    "level": "warning",
    "text": "S FY27 Q3 财报对照：部分通过（1 项标准通过 0 项）。S FY27Q3 收入 +22%、上调全年指引，盘前涨约 10–14%"
@@ -81,6 +86,16 @@
    "kind": "earn",
    "level": "warning",
    "text": "ZS FY27 Q1 财报对照：部分通过（3 项标准通过 1 项）。ZS FY27Q1 ARR+21%，同日被 CRWD 收购，撤指引，收涨 17.7%"
+  },
+  {
+   "kind": "data",
+   "level": "warning",
+   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
+  },
+  {
+   "kind": "data",
+   "level": "critical",
+   "text": "IBKR 与 Yahoo 今日都取不到行情，页面仍停留在 2026-12-04 收盘；14:00 会自动补跑"
   }
  ],
  "archives": [
