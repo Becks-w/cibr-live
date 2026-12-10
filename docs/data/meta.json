@@ -1,43 +1,44 @@
 {
- "asof": "2026-12-08",
- "generated_at": "2026-12-09 03:01 UTC",
- "window_start": "2025-12-08",
+ "asof": "2026-12-09",
+ "generated_at": "2026-12-10 03:40 UTC",
+ "window_start": "2025-12-09",
  "ytd_start": "2026-01-02",
  "n_days": 501,
  "sources": {
-  "gateway": "down",
+  "gateway": "connected",
   "counts": {
-   "yahoo": 29
+   "ibkr": 27,
+   "yahoo": 2
   },
-  "fetched_at": "2026-12-09 03:01 UTC",
+  "fetched_at": "2026-12-10 03:40 UTC",
   "per_ticker": {
-   "CIBR": "yahoo",
-   "HACK": "yahoo",
-   "BUG": "yahoo",
-   "IGV": "yahoo",
-   "SMH": "yahoo",
-   "SOXX": "yahoo",
-   "QQQ": "yahoo",
-   "SPY": "yahoo",
-   "NVDA": "yahoo",
-   "AVGO": "yahoo",
-   "CRWD": "yahoo",
-   "PANW": "yahoo",
-   "FTNT": "yahoo",
-   "ZS": "yahoo",
-   "NET": "yahoo",
-   "OKTA": "yahoo",
-   "S": "yahoo",
-   "CHKP": "yahoo",
-   "GEN": "yahoo",
-   "TENB": "yahoo",
-   "RBRK": "yahoo",
-   "QLYS": "yahoo",
-   "AKAM": "yahoo",
-   "FFIV": "yahoo",
-   "CSCO": "yahoo",
-   "DDOG": "yahoo",
-   "SNOW": "yahoo",
+   "CIBR": "ibkr",
+   "HACK": "ibkr",
+   "BUG": "ibkr",
+   "IGV": "ibkr",
+   "SMH": "ibkr",
+   "SOXX": "ibkr",
+   "QQQ": "ibkr",
+   "SPY": "ibkr",
+   "NVDA": "ibkr",
+   "AVGO": "ibkr",
+   "CRWD": "ibkr",
+   "PANW": "ibkr",
+   "FTNT": "ibkr",
+   "ZS": "ibkr",
+   "NET": "ibkr",
+   "OKTA": "ibkr",
+   "S": "ibkr",
+   "CHKP": "ibkr",
+   "GEN": "ibkr",
+   "TENB": "ibkr",
+   "RBRK": "ibkr",
+   "QLYS": "ibkr",
+   "AKAM": "ibkr",
+   "FFIV": "ibkr",
+   "CSCO": "ibkr",
+   "DDOG": "ibkr",
+   "SNOW": "ibkr",
    "^VIX": "yahoo",
    "^TNX": "yahoo"
   }
@@ -59,18 +60,8 @@
  "alerts": [
   {
    "kind": "move",
-   "level": "good",
-   "text": "CIBR 单日 +4.6%（SMH -0.1%、QQQ +0.9%、IGV +3.9%）；当日成交量 3.56 百万股，为前 20 个交易日日均成交量（2.77 百万股）的 1.28 倍（温和放量；Yahoo 全市场口径）"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "FTNT 单日 +9.6%"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "RBRK 单日 +8.4%"
+   "level": "serious",
+   "text": "RBRK 单日 -8.5%"
   },
   {
    "kind": "zone",
@@ -96,11 +87,6 @@
    "kind": "earn",
    "level": "warning",
    "text": "ZS FY27 Q1 财报对照：部分通过（3 项标准通过 1 项）。ZS FY27Q1 ARR+21%，同日被 CRWD 收购，撤指引，收涨 17.7%"
-  },
-  {
-   "kind": "data",
-   "level": "warning",
-   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
   }
  ],
  "archives": [
@@ -126,6 +112,7 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-04",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ]
 }
