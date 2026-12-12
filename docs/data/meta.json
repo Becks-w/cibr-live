@@ -1,46 +1,45 @@
 {
  "asof": "2026-12-10",
- "generated_at": "2026-12-11 05:16 UTC",
+ "generated_at": "2026-12-12 06:37 UTC",
  "window_start": "2025-12-10",
  "ytd_start": "2026-01-02",
  "n_days": 501,
  "sources": {
-  "gateway": "connected",
+  "gateway": "down",
   "counts": {
-   "ibkr": 5,
-   "yahoo": 24
+   "stale": 29
   },
-  "fetched_at": "2026-12-11 05:16 UTC",
+  "fetched_at": "2026-12-12 06:12 UTC",
   "per_ticker": {
-   "CIBR": "ibkr",
-   "HACK": "ibkr",
-   "BUG": "ibkr",
-   "IGV": "ibkr",
-   "SMH": "ibkr",
-   "SOXX": "yahoo",
-   "QQQ": "yahoo",
-   "SPY": "yahoo",
-   "NVDA": "yahoo",
-   "AVGO": "yahoo",
-   "CRWD": "yahoo",
-   "PANW": "yahoo",
-   "FTNT": "yahoo",
-   "ZS": "yahoo",
-   "NET": "yahoo",
-   "OKTA": "yahoo",
-   "S": "yahoo",
-   "CHKP": "yahoo",
-   "GEN": "yahoo",
-   "TENB": "yahoo",
-   "RBRK": "yahoo",
-   "QLYS": "yahoo",
-   "AKAM": "yahoo",
-   "FFIV": "yahoo",
-   "CSCO": "yahoo",
-   "DDOG": "yahoo",
-   "SNOW": "yahoo",
-   "^VIX": "yahoo",
-   "^TNX": "yahoo"
+   "CIBR": "stale:ibkr",
+   "HACK": "stale:ibkr",
+   "BUG": "stale:ibkr",
+   "IGV": "stale:ibkr",
+   "SMH": "stale:ibkr",
+   "SOXX": "stale:yahoo",
+   "QQQ": "stale:yahoo",
+   "SPY": "stale:yahoo",
+   "NVDA": "stale:yahoo",
+   "AVGO": "stale:yahoo",
+   "CRWD": "stale:yahoo",
+   "PANW": "stale:yahoo",
+   "FTNT": "stale:yahoo",
+   "ZS": "stale:yahoo",
+   "NET": "stale:yahoo",
+   "OKTA": "stale:yahoo",
+   "S": "stale:yahoo",
+   "CHKP": "stale:yahoo",
+   "GEN": "stale:yahoo",
+   "TENB": "stale:yahoo",
+   "RBRK": "stale:yahoo",
+   "QLYS": "stale:yahoo",
+   "AKAM": "stale:yahoo",
+   "FFIV": "stale:yahoo",
+   "CSCO": "stale:yahoo",
+   "DDOG": "stale:yahoo",
+   "SNOW": "stale:yahoo",
+   "^VIX": "stale:yahoo",
+   "^TNX": "stale:yahoo"
   }
  },
  "narrative_date": "2026-11-19",
@@ -61,7 +60,7 @@
   {
    "kind": "move",
    "level": "serious",
-   "text": "CIBR 单日 -3.1%（SMH -5.1%、QQQ -3.2%、IGV -3.5%）；当日成交量 2.06 百万股，为前 20 个交易日日均成交量（2.29 百万股）的 0.90 倍（缩量；IBKR 常规交易时段口径，低于含盘前盘后的全市场成交量）"
+   "text": "CIBR 单日 -3.1%（SMH -5.1%、QQQ -3.2%、IGV -3.5%）；当日成交量 2.06 百万股，为前 20 个交易日日均成交量（2.29 百万股）的 0.90 倍（缩量；Yahoo 全市场口径）"
   },
   {
    "kind": "zone",
@@ -69,9 +68,14 @@
    "text": "CIBR 收复 101：回撤结束条件触发"
   },
   {
-   "kind": "cal",
+   "kind": "data",
    "level": "warning",
-   "text": "2026-12-11 联邦拨款到期：是否停摆（联邦安全预算 ≈ LDOS/BAH/SAIC/PANW 政府业务）"
+   "text": "IBKR Gateway 未连上，本次行情来自 Yahoo"
+  },
+  {
+   "kind": "data",
+   "level": "critical",
+   "text": "IBKR 与 Yahoo 今日都取不到行情，页面仍停留在 2026-12-10 收盘；14:00 会自动补跑"
   }
  ],
  "archives": [
