@@ -1,7 +1,7 @@
 {
- "asof": "2026-12-30",
- "generated_at": "2026-12-31 03:01 UTC",
- "window_start": "2025-12-30",
+ "asof": "2026-12-31",
+ "generated_at": "2027-01-01 03:08 UTC",
+ "window_start": "2025-12-31",
  "ytd_start": "2026-01-02",
  "n_days": 501,
  "sources": {
@@ -9,7 +9,7 @@
   "counts": {
    "yahoo": 29
   },
-  "fetched_at": "2026-12-31 03:01 UTC",
+  "fetched_at": "2027-01-01 03:08 UTC",
   "per_ticker": {
    "CIBR": "yahoo",
    "HACK": "yahoo",
@@ -58,16 +58,6 @@
  "title": "网络安全行业深度复盘：CIBR 龙头",
  "alerts": [
   {
-   "kind": "move",
-   "level": "good",
-   "text": "CIBR 单日 +3.0%（SMH -1.6%、QQQ -0.8%、IGV +0.9%）；当日成交量 6.15 百万股，为前 20 个交易日日均成交量（3.31 百万股）的 1.86 倍（放量；Yahoo 全市场口径）"
-  },
-  {
-   "kind": "move",
-   "level": "good",
-   "text": "RBRK 单日 +10.2%"
-  },
-  {
    "kind": "zone",
    "level": "good",
    "text": "CIBR 收复 101：回撤结束条件触发"
@@ -112,6 +102,7 @@
   "2026-12-24",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ]
 }
